@@ -1,0 +1,6 @@
+{
+  "name": "የድሬዳዋ ኮሙኒኬሽን የስራ ስምሪትና ምደባ ስርዓት",
+  "description": "የድሬዳዋ አስተዳደር መንግሥት ኮሙኒኬሽን ጉዳዮች ቢሮ የስራ ስምሪት፣ የሰራተኞችና የተሽከርካሪ ምደባ፣ እና የቀጥታ ክትትል ዘመናዊ መተግበሪያ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
